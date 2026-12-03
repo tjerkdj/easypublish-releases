@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<changelogs>
+  <changelog>
+    <element>pkg_easypublish</element>
+    <type>package</type>
+    <version>0.2.0</version>
+    <addition>
+      <item>Wizard op de website in vier stappen: titel, tekst, foto, controleren en publiceren (menu-item EasyPublish » Mijn berichten of Nieuw bericht).</item>
+      <item>Eenvoudige editor (vet, schuin, kopje, lijstje, link); geplakte tekst verliest zijn opmaak; tekst wordt op de server gefilterd.</item>
+      <item>Foto's worden op het toestel verkleind en op de server opnieuw opgeslagen: rechtop gezet, zonder EXIF/GPS, maximaal 1600 px.</item>
+      <item>Mijn berichten: aanpassen, bekijken, online zetten, offline halen en verwijderen (naar de prullenbak).</item>
+      <item>Pagina's die met een pagebuilder zijn gemaakt worden herkend en niet met de wizard bewerkt.</item>
+      <item>Pro: extra categorieën en inplannen (online vanaf / offline vanaf).</item>
+      <item>Duidelijke melding als een foto groter is dan de server aanneemt.</item>
+      <item>Werkt ook zonder JavaScript. Getest op Joomla 6.2.1 met Playwright (iPhone en desktop).</item>
+    </addition>
+  </changelog>
+</changelogs>
