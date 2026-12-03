@@ -3,11 +3,9 @@
   <changelog>
     <element>pkg_easypublish</element>
     <type>package</type>
-    <version>0.2.2</version>
+    <version>0.2.3</version>
     <addition>
-      <item>Kiezen in welke categorie een bericht komt is nu gratis: de extra categorieën bij de opties werken ook zonder Pro.</item>
-      <item>Pro: bericht ook in een menu zetten, als hoofdpunt of onder een bestaand menu-item (optie Menu's). Het menu-item gaat mee online, offline of naar de prullenbak; menu-items van de beheerder zelf worden nooit aangepast.</item>
-      <item>Pro: schrijfhulp in de wizard (uitschrijven, verbeteren, korter maken, vertalen) met de eigen API-sleutel van Anthropic, OpenAI (of compatibel) of Google Gemini. Het resultaat wordt net zo gefilterd als zelf getypte tekst en kan worden teruggezet.</item>
+      <item>Ingelogd zonder rechten: in plaats van een foutpagina toont EasyPublish nu een duidelijke melding, met wie er is ingelogd en een knop om met een ander account in te loggen.</item>
     </addition>
   </changelog>
 </changelogs>

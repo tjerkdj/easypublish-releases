@@ -5,13 +5,13 @@
     <description>EasyPublish: stap voor stap publiceren zonder kennis van Joomla.</description>
     <element>pkg_easypublish</element>
     <type>package</type>
-    <version>0.2.2</version>
+    <version>0.2.3</version>
     <client>site</client>
-    <infourl title="EasyPublish 0.2.2">https://github.com/tjerkdj/easypublish-releases/releases/tag/v0.2.2</infourl>
+    <infourl title="EasyPublish 0.2.3">https://github.com/tjerkdj/easypublish-releases/releases/tag/v0.2.3</infourl>
     <downloads>
-      <downloadurl type="full" format="zip">https://webspinnerdesign.nl/componenten/easypublish/pkg_easypublish-0.2.2.zip</downloadurl>
+      <downloadurl type="full" format="zip">https://webspinnerdesign.nl/componenten/easypublish/pkg_easypublish-0.2.3.zip</downloadurl>
     </downloads>
-    <sha512>140649077ec560bc349843b97971bf61c2e27dff0aa005790f52905a14e1ab052c9b0e79d2a80743b13da2a2768570e4e53d0a0c298757b36b24b45e17e5f53d</sha512>
+    <sha512>7daa6c0b1a4fff19dc8ae606a461432529feb11418dc963dc2e6b7cf0b8402041c152522b212860e0b92d2d56a595108ee35684b6c329967e8081c44e57cd516</sha512>
     <changelogurl>https://webspinnerdesign.nl/componenten/easypublish/changelog.xml</changelogurl>
     <tags><tag>stable</tag></tags>
     <maintainer>Webspinner Internet Service</maintainer>
