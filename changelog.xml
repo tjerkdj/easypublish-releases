@@ -3,9 +3,11 @@
   <changelog>
     <element>pkg_easypublish</element>
     <type>package</type>
-    <version>0.2.1</version>
+    <version>0.2.2</version>
     <addition>
-      <item>Optie "Titel en datum tonen" (standaard aan): elk bericht toont titel en publicatiedatum, ook als de site die standaard verbergt.</item>
+      <item>Kiezen in welke categorie een bericht komt is nu gratis: de extra categorieën bij de opties werken ook zonder Pro.</item>
+      <item>Pro: bericht ook in een menu zetten, als hoofdpunt of onder een bestaand menu-item (optie Menu's). Het menu-item gaat mee online, offline of naar de prullenbak; menu-items van de beheerder zelf worden nooit aangepast.</item>
+      <item>Pro: schrijfhulp in de wizard (uitschrijven, verbeteren, korter maken, vertalen) met de eigen API-sleutel van Anthropic, OpenAI (of compatibel) of Google Gemini. Het resultaat wordt net zo gefilterd als zelf getypte tekst en kan worden teruggezet.</item>
     </addition>
   </changelog>
 </changelogs>
