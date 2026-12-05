@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<changelogs>
+  <changelog>
+    <element>pkg_svgmedia</element>
+    <type>package</type>
+    <version>1.1.0</version>
+    <addition>
+      <item>Opgenomen in de projecten van Webspinner: eigen pakket (pkg_svgmedia) met updateserver, zodat sites updates zien onder Systeem → Update → Extensies.</item>
+      <item>Licentiesleutel ingebouwd (veld in de plugin of downloadsleutel bij de updatesite). De controle staat nog uit; de plugin werkt zonder sleutel.</item>
+      <item>Duitse vertaling toegevoegd, naast Engels en Nederlands.</item>
+      <item>De plugin staat meteen aan na een eerste installatie; bij een update blijft de instelling van de site staan.</item>
+      <item>Werkt op Joomla 5 en 6 (PHP 8.1+). Installeert over versie 1.0.0 heen.</item>
+    </addition>
+  </changelog>
+</changelogs>

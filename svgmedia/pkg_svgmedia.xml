@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<updates>
+  <update>
+    <name>SVG in Mediabeheer</name>
+    <description>SVG in Mediabeheer: SVG-afbeeldingen toestaan in Joomla Mediabeheer.</description>
+    <element>pkg_svgmedia</element>
+    <type>package</type>
+    <version>1.1.0</version>
+    <client>site</client>
+    <infourl title="SVG in Mediabeheer 1.1.0">https://github.com/tjerkdj/easypublish-releases/releases/tag/svgmedia-v1.1.0</infourl>
+    <downloads>
+      <downloadurl type="full" format="zip">https://webspinnerdesign.nl/componenten/svgmedia/pkg_svgmedia-1.1.0.zip</downloadurl>
+    </downloads>
+    <sha512>2830c15e49aa8b684cff4ad8db3df6f286afd6099e59a2e607bf50395ddbeafb498d1c6fa3b7419f78b42a8824d77bf26db27b2bd56e60556ccffb2a883f12ea</sha512>
+    <changelogurl>https://webspinnerdesign.nl/componenten/svgmedia/changelog.xml</changelogurl>
+    <tags><tag>stable</tag></tags>
+    <maintainer>Webspinner Internet Service</maintainer>
+    <maintainerurl>https://www.webspinnerdesign.nl</maintainerurl>
+    <targetplatform name="joomla" version="(5|6)\.[0-9]+"/>
+    <php_minimum>8.1</php_minimum>
+  </update>
+</updates>
